@@ -8,6 +8,9 @@ authors:
     affiliation: Independent
     orcid: "https://orcid.org/0009-0002-8914-5603"
 date-released: "2026-12-28"
+version: "1.0.0"
+doi: "10.5281/zenodo.25735692"
+commit: "3c35ddae4f7de48b93e3bb31ba17afb58e22d455"
 repository-code: "https://github.com/tee-20190/three-color-ramsey-multiplicity"
 license: MIT
 keywords:

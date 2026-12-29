@@ -2,6 +2,8 @@
 
 **Thomas Shanahan** · [ORCID 0009-0002-8914-5603](https://orcid.org/0009-0002-8914-5603)
 
+Archived release [v1.0.0](https://github.com/tee-20190/three-color-ramsey-multiplicity/releases/tag/v1.0.0) · DOI [10.5281/zenodo.25735692](https://doi.org/10.5281/zenodo.25735692) · commit `3c35ddae4f7de48b93e3bb31ba17afb58e22d455`
+
 How few monochromatic $t$-sets can a three-colouring of the edges of a large complete graph have? For the limiting minimum fraction $c_t^{(3)}$, we prove that $\limsup_{t\to\infty}(-\log c_t^{(3)})/t^2\le 2.11381$. In particular $c_t^{(3)}\ge 8.28^{-t^2}$ for all sufficiently large $t$. We first use ordinary pivots to identify the only possible expensive output colour. We then retain a second vertex set only if the local densities require it. The same walk supports several ways to count the final clique. For comparison we determine the exponential rate of Conlon’s multicolour recurrence for every fixed palette. Its three-colour base lies strictly between $8.321$ and $8.322$. Two exact rational computations check the finite inequalities.
 
 ## Manuscript
