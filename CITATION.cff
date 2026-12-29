@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this verification code, witness data, or manuscript, please cite it as below."
+type: software
+title: "Three-colour Ramsey multiplicity beyond the ordinary pivot recurrence"
+authors:
+  - family-names: Shanahan
+    given-names: Thomas
+    affiliation: Independent
+    orcid: "https://orcid.org/0009-0002-8914-5603"
+date-released: "2026-12-28"
+repository-code: "https://github.com/tee-20190/three-color-ramsey-multiplicity"
+license: MIT
+keywords:
+  - Ramsey theory
+  - Ramsey multiplicity
+  - extremal combinatorics
+  - exact rational verification
+abstract: >-
+  The minimum limiting fraction of monochromatic t-sets in three colours is at least (25/207)^(t^2) for all sufficiently large t. Delayed activation of a common neighbourhood gives a log-rate upper bound of 211381/100000. Two standard-library Python implementations check the finite inequalities. AI systems assisted with mathematical development, drafting, programming and checks of the argument. The accompanying programs verify finite inequalities. The analytic argument remains open to independent review. No peer review or proof-assistant verification is claimed. Multi-part licensing: verification code, scripts and build helpers are licensed under the MIT License (LICENSE); certificates, witness data, tables and documentation are licensed under CC BY 4.0 (LICENSE-DATA); the manuscript (LaTeX, PDF and its Markdown copy) is Copyright (c) 2026 Thomas Shanahan, All rights reserved (LICENSE-MANUSCRIPT).
